@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "status": "ok",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "platforms": {
+    "ios": {
+      "latestVersion": "1.1.0",
+      "minimumSupportedVersion": "1.0.0",
+      "appStoreId": "6759099773"
+    },
+    "android": {
+      "latestVersion": "1.0.1",
+      "minimumSupportedVersion": "1.0.0"
+    }
+  }
+}
